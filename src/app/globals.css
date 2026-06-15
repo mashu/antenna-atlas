@@ -1,0 +1,132 @@
+:root {
+  --ink: #0d1117;
+  --ink2: #0b0f14;
+  --panel: #161b22;
+  --panel2: #1c232c;
+  --line: #2a333d;
+  --grid: rgba(120, 160, 200, 0.05);
+  --wire: #cdd9e6;
+  --mast: #5d6b7a;
+  --earth: #566472;
+  --trace: #f2a93b;
+  --trace2: #ffc46b;
+  --text: #e6edf3;
+  --muted: #8b98a5;
+  --dim: #6a7682;
+  --reg: #7bc96f;
+  --danger: #e85d5d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ink);
+  background-image: linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+  color: var(--text);
+  font-family: 'IBM Plex Sans', system-ui, sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--trace);
+  outline-offset: 2px;
+}
+
+/* ---- Shared SVG schematic classes (referenced from raw SVG strings) ---- */
+.a-wire {
+  stroke: var(--wire);
+  stroke-width: 2.4;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.a-mast {
+  stroke: var(--mast);
+  stroke-width: 2;
+}
+.a-feedline {
+  stroke: var(--trace);
+  stroke-width: 1.5;
+  fill: none;
+}
+.a-feed {
+  fill: var(--trace);
+  stroke: var(--ink2);
+  stroke-width: 1;
+}
+.a-gnd {
+  stroke: var(--earth);
+  stroke-width: 2;
+}
+.a-tick {
+  stroke: var(--earth);
+  stroke-width: 1.3;
+}
+.a-dash {
+  stroke: var(--wire);
+  stroke-width: 1.6;
+  fill: none;
+  stroke-dasharray: 4 3;
+  opacity: 0.85;
+}
+.a-dir {
+  stroke: var(--trace);
+  stroke-width: 2;
+}
+.a-head {
+  fill: var(--trace);
+  stroke: none;
+}
+.a-lobe {
+  fill: var(--trace);
+  opacity: 0.12;
+}
+.a-txt {
+  fill: var(--muted);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9.5px;
+}
+.a-txt2 {
+  fill: var(--trace2);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9.5px;
+}
+.a-box {
+  fill: var(--panel2);
+  stroke: var(--wire);
+  stroke-width: 1.4;
+}
+.a-boxt {
+  fill: var(--text);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9px;
+  text-anchor: middle;
+}
+.a-res {
+  fill: none;
+  stroke: var(--danger);
+  stroke-width: 1.8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

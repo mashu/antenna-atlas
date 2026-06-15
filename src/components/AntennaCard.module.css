@@ -1,0 +1,135 @@
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  scroll-margin-top: 150px;
+  transition: border-color 0.15s, transform 0.15s;
+}
+.card:hover {
+  border-color: var(--mast);
+}
+.card:target {
+  border-color: var(--trace);
+  box-shadow: 0 0 0 2px rgba(242, 169, 59, 0.25);
+}
+.dia {
+  position: relative;
+  background: var(--ink2);
+  border-bottom: 1px solid var(--line);
+  padding: 10px 12px;
+}
+.tags {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  max-width: 60%;
+}
+.body {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.name {
+  font-family: 'Saira', sans-serif;
+  font-size: 21px;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+.alias {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  color: var(--trace);
+  margin: 2px 0 14px;
+}
+.params {
+  margin: 0 0 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.param {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 10px;
+}
+.param dt {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--dim);
+  padding-top: 1px;
+}
+.param dd {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text);
+}
+.pc {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 2px 0 14px;
+}
+.pc h4 {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 6px;
+}
+.pros h4 {
+  color: var(--reg);
+}
+.cons h4 {
+  color: var(--danger);
+}
+.pc ul {
+  margin: 0;
+  padding-left: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.pc li {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.use {
+  margin-top: auto;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.useRow {
+  margin: 0;
+  font-size: 12.5px;
+  color: var(--text);
+  display: flex;
+  gap: 9px;
+  align-items: baseline;
+}
+.useTag {
+  flex: none;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9.5px;
+  letter-spacing: 0.06em;
+  color: var(--reg);
+  border: 1px solid #2f4a2c;
+  border-radius: 3px;
+  padding: 1px 5px;
+}
+.useTag.no {
+  color: var(--danger);
+  border-color: #5a2c2c;
+}

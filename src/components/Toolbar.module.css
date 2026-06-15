@@ -1,0 +1,63 @@
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(13, 17, 23, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0 13px;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  align-items: center;
+}
+.search {
+  flex: 1 1 360px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: var(--text);
+  font-size: 14px;
+  font-family: 'IBM Plex Mono', monospace;
+}
+.search:focus {
+  border-color: var(--trace);
+  outline: none;
+}
+.search::placeholder {
+  color: var(--dim);
+}
+.viewToggle {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.viewToggle button {
+  background: var(--panel);
+  border: 0;
+  color: var(--muted);
+  padding: 9px 16px;
+  font-size: 13px;
+  font-family: 'IBM Plex Mono', monospace;
+  cursor: pointer;
+  transition: 0.15s;
+}
+.viewToggle button:hover {
+  color: var(--text);
+}
+.viewToggle button.on {
+  background: var(--trace);
+  color: #1a1205;
+  font-weight: 600;
+}
+.count {
+  margin-left: auto;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  color: var(--dim);
+  white-space: nowrap;
+}

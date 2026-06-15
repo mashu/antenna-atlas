@@ -1,0 +1,18 @@
+.bar {
+  display: inline-flex;
+  gap: 2px;
+  align-items: center;
+}
+.bar i {
+  width: 8px;
+  height: 11px;
+  border-radius: 1px;
+  background: var(--line);
+  display: inline-block;
+}
+.bar i.fill {
+  background: var(--trace);
+}
+.bar.warn i.fill {
+  background: var(--danger);
+}
